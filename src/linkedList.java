@@ -12,10 +12,9 @@ public class linkedList {
         l1.add(6);
         l1.addLast(7);
         l1.addFirst(0);
-        for (int i=0; i< l1.size(); i++){
-            System.out.println(l1.get(i));
-    }
-        System.out.println(l1.contains(8));
-
+        for (int i = 0; i < l1.size(); i++) {
+            System.out.println(l1);
+        }
+        System.out.println(l1.contains(9));
     }
 }
